@@ -67,6 +67,7 @@ public class DealDtos {
         public BigDecimal commissionAmount; // optional
         public String venue; // optional
         public String phoneNumber; // optional
+        public String instagramId; // optional, stored on the deal only
         public String city; // optional
         public String notes; // optional: free-form notes about the deal
         public Boolean finalThankYouSent; // optional
@@ -116,6 +117,7 @@ public class DealDtos {
         public BigDecimal commissionAmount;
         public String venue;
         public String phoneNumber;
+        public String instagramId; // optional, stored on the deal only
         public String city;
         public String notes; // optional: free-form notes about the deal
         public Boolean finalThankYouSent;
