@@ -219,6 +219,7 @@ public class DealServiceImpl implements DealService {
             personRepository.save(person);
         }
         deal.setPhoneNumber(request.phoneNumber);
+        deal.setInstagramId(request.instagramId);
         deal.setCity(request.city);
         deal.setNotes(request.notes);
         deal.setFinalThankYouSent(request.finalThankYouSent);
@@ -551,6 +552,9 @@ public class DealServiceImpl implements DealService {
         }
         if (request.phoneNumber != null) {
             deal.setPhoneNumber(request.phoneNumber);
+        }
+        if (request.instagramId != null) {
+            deal.setInstagramId(request.instagramId);
         }
         if (request.city != null) {
             deal.setCity(request.city);
@@ -2360,6 +2364,7 @@ public class DealServiceImpl implements DealService {
         deal.setEventType(source.getEventType());
         deal.setVenue(source.getVenue());
         deal.setPhoneNumber(source.getPhoneNumber());
+        deal.setInstagramId(source.getInstagramId());
         deal.setCity(source.getCity());
         deal.setNotes(source.getNotes());
         deal.setEventDate(source.getEventDate());

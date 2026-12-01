@@ -120,6 +120,9 @@ public class Deal {
     @Column(name = "phone_number", nullable = true)
     private String phoneNumber;
 
+    @Column(name = "instagram_id", nullable = true, length = 255)
+    private String instagramId;
+
     @Column(name = "city", nullable = true, length = 255)
     private String city;
 
@@ -286,6 +289,8 @@ public class Deal {
     public void setVenue(String venue) { this.venue = venue; }
     public String getPhoneNumber() { return phoneNumber; }
     public void setPhoneNumber(String phoneNumber) { this.phoneNumber = phoneNumber; }
+    public String getInstagramId() { return instagramId; }
+    public void setInstagramId(String instagramId) { this.instagramId = instagramId; }
     public String getCity() { return city; }
     public void setCity(String city) { this.city = city; }
     public String getNotes() { return notes; }

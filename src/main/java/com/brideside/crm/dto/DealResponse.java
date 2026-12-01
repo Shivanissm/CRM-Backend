@@ -30,6 +30,7 @@ public class DealResponse {
     public LocalDateTime updatedAt;
     public String venue;
     public String phoneNumber;
+    public String instagramId;
     public String city;
     public String notes;
     public Boolean finalThankYouSent;

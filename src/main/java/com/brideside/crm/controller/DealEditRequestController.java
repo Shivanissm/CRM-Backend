@@ -128,6 +128,7 @@ public class DealEditRequestController {
         r.updatedAt = d.getUpdatedAt();
         r.venue = d.getVenue();
         r.phoneNumber = d.getPhoneNumber();
+        r.instagramId = d.getInstagramId();
         r.city = d.getCity();
         r.notes = d.getNotes();
         r.finalThankYouSent = d.getFinalThankYouSent();
