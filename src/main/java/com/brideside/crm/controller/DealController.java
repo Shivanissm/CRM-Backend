@@ -54,7 +54,7 @@ public class DealController {
     @Operation(summary = "List deals", description = "List deals with optional filters, sorting, and pagination. " +
             "Filters: pipelineId, personId, status (IN_PROGRESS/WON/LOST/all), organizationId, categoryId, managerId, stageId, dateFrom (YYYY-MM-DD), dateTo (YYYY-MM-DD), search (name/venue/person/organization), source (Direct/Divert/Reference/Planner/TBS). " +
             "Sort: 'field,direction' (e.g., 'name,asc' or 'value,desc'). Default: 'nextActivity,asc'. " +
-            "Pagination: limit (default: 100), offset (default: 0). " +
+            "Pagination: limit (default: 1000, maximum: 1000), offset (default: 0). " +
             "Response: by default returns a JSON array of deals (legacy). Pass wrapped=true for {deals, totalCount, persons, activities}. " +
             "X-Total-Count header is always set.")
     public ResponseEntity<?> list(

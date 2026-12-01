@@ -852,7 +852,7 @@ public class DealServiceImpl implements DealService {
         
         // Determine pagination bounds up-front (used for partial sorting optimization)
         int totalSize = deals.size();
-        int limitValue = (limit != null && limit > 0) ? limit : 100; // Default limit: 100
+        int limitValue = (limit != null && limit > 0) ? Math.min(limit, 1000) : 1000;
         int offsetValue = (offset != null && offset >= 0) ? offset : 0; // Default offset: 0
 
         if (totalSize == 0 || offsetValue >= totalSize) {
