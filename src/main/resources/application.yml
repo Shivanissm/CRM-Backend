@@ -85,6 +85,11 @@ app:
       cron: ${DAILY_REPORT_CRON:0 0 9 * * *}
       # Comma-separated list of recipients for scheduled sends
       recipients: ${DAILY_REPORT_RECIPIENTS:}
+    pipeline:
+      enabled: ${PIPELINE_REPORT_ENABLED:false}
+      # 11:00 AM India time. The mail covers the previous calendar day.
+      cron: ${PIPELINE_REPORT_CRON:0 0 11 * * *}
+      recipients: ${PIPELINE_REPORT_RECIPIENTS:shivanisatyam307612@gmail.com,sanyam@houseofbarqat.in,surabhi@houseofbarqat.in}
 
 springdoc:
   api-docs:
