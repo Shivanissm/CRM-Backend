@@ -141,8 +141,8 @@ log "Free disk: ${FREE_MB} MB"
 mysqldump --defaults-extra-file="$CNF" \
   --single-transaction \
   --default-character-set=utf8mb4 \
+  --no-tablespaces \
   --routines \
-  --events \
   --triggers \
   "${DUMP_EXTRA[@]}" \
   "$DB_NAME" | gzip -c > "$TMP_OUT"
